@@ -1,10 +1,14 @@
 Changelog:
 
+Beta 0.1.0:
+- First Beta Release.
+
 Beta 0.2.0:
 - Made the textures for Kryptonite, Piglinite and Enderite match their dimensions.
 - Kryptonite will now actually spawn in the nether.
 - Slightly tweaked Advanced Crafting & Purifier crafting (from a failed test of making them more like normal crafting table style)
 
-Beta 0.3.0 (Not out yet but will be 3/9/23):
-- Added Deeper End dimension.
-- Gave Alien Overlord an actual texture.
+Beta 0.3.0 (Not out yet but should be by the end of 3/9/23):
+- Added Deeper End dimension including a Deeper End biome in which the new Enderite Dragon can spawn.
+- Added End Grass which spawns in the deeper end biome.
+- Gave Alien Overlord an actual texture & model.
