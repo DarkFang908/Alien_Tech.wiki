@@ -13,3 +13,7 @@ Beta 0.3.0:
 - Added End Grass which spawns in the deeper end biome.
 - Gave Alien Overlord an actual texture & model.
 - Several fixes to the biomes and entities to make them spawn & behave how intended.
+
+Beta 0.3.1:
+- Added Enderwood (Deeper End Wood Type).
+- Lowered Endermen spwawn in Deeper End.
