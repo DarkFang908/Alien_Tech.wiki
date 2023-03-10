@@ -8,7 +8,8 @@ Beta 0.2.0:
 - Kryptonite will now actually spawn in the nether.
 - Slightly tweaked Advanced Crafting & Purifier crafting (from a failed test of making them more like normal crafting table style)
 
-Beta 0.3.0 (Not out yet but should be by the end of 3/9/23):
-- Added Deeper End dimension including a Deeper End biome in which the new Enderite Dragon can spawn.
+Beta 0.3.0:
+- Added Deeper End dimension including a Deeper End biome in which the new Enderite Dragon can spawn. (it does not yet do damage.)
 - Added End Grass which spawns in the deeper end biome.
 - Gave Alien Overlord an actual texture & model.
+- Several fixes to the biomes and entities to make them spawn & behave how intended.
