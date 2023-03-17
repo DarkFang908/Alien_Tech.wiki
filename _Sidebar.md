@@ -17,3 +17,8 @@ Beta 0.3.0:
 Beta 0.3.1:
 - Added Enderwood (Deeper End Wood Type).
 - Lowered Endermen spwawn in Deeper End.
+
+Beta 0.4.1:
+- Added Rainbow Ore, Dust, Block, Spirit, Grass, Apple, Wood set, Animals & Dimension.
+- Added C*m. I'm not joking. I made c*m in minecraft.
+- I think I fixed deeper end enderman spawning.
